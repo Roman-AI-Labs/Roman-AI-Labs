@@ -5,7 +5,7 @@
 <h3 align="center">Systems builder · Local-first · Fail-closed</h3>
 
 <p align="center">
-  <sub>Former Red Seal mechanic → sovereign tooling, edge AI, and 4D systems</sub>
+  <sub>Former Red Seal mechanic → honest tooling, edge AI, and 4D systems</sub>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## Current Focus
 
-Sovereign tooling for people who run their own machines: local-first, fail-closed, portable down to a phone.
+Honest tooling for people who run their own machines: local-first, fail-closed, portable down to a phone.
 
 - **Credential sovereignty** — SSH keys stay in an encrypted vault; agents get status, never secrets.
 - **Mobile-native build chains** — iOS and Android workflows from Linux, Termux, and PRoot.
