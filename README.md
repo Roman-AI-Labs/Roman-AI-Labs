@@ -19,7 +19,7 @@
 
 Honest tooling for people who run their own machines: local-first, fail-closed, portable down to a phone.
 
-- **Credential sovereignty** — SSH keys stay in an encrypted vault; agents get status, never secrets.
+- **Credential custody** — SSH keys stay in an encrypted vault; agents get status, never secrets.
 - **Mobile-native build chains** — iOS and Android workflows from Linux, Termux, and PRoot.
 - **4D systems** — phase-aware language design backed by hash-attested verification.
 - **Local compute** — private LLM chat and distributed CPU across hardware you already own.
